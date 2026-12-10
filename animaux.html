@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nos animaux | PetConnect</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="logo" href="index.html">🐾 PetConnect</a>
+      <button class="menu-btn">☰ Menu</button>
+      <nav><ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="animaux.html" class="active">Animaux</a></li><li><a href="adoption.html">Adoption</a></li><li><a href="favoris.html">Favoris <span class="fav-count">0</span></a></li><li><a href="favoris.html#contact">Contact</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="contenu">
+
+    <section class="container">
+      <h1>Nos animaux</h1>
+      <form id="filters" class="filters">
+        <label>Recherche par nom<input type="search" id="search" placeholder="Ex. : Milo"></label>
+        <label>Espèce<select id="species"><option value="">Toutes</option><option value="Chien">Chien</option><option value="Chat">Chat</option><option value="Lapin">Lapin</option></select></label>
+        <label>Âge<select id="age"><option value="">Tous</option><option value="jeune">Moins de 2 ans</option><option value="adulte">2 à 6 ans</option><option value="senior">7 ans et plus</option></select></label>
+        <label>Taille<select id="size"><option value="">Toutes</option><option value="Petit">Petit</option><option value="Moyen">Moyen</option><option value="Grand">Grand</option></select></label>
+        <label>Disponibilité<select id="status"><option value="">Tous</option><option value="disponible">Disponible</option><option value="adopté">Adopté</option></select></label>
+        <label>Tri<select id="sort"><option value="">Par défaut</option><option value="asc">Âge croissant</option><option value="desc">Âge décroissant</option></select></label>
+        <label class="check"><input type="checkbox" id="only-fav"> Favoris seulement</label>
+        <button type="reset" class="btn secondary">Réinitialiser</button>
+      </form>
+      <p id="count"></p>
+      <div id="list" class="grid"></div>
+      <p id="empty" class="empty" hidden>Aucun animal trouvé. Modifiez ou réinitialisez les filtres.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>PetConnect</strong> : projet universitaire. Animaux, chiffres et coordonnées fictifs.</p>
+    </div>
+  </footer>
+  <div id="toast" class="toast"></div>
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/animaux.js"></script>
+</body>
+</html>

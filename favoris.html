@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Favoris et contact | PetConnect</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container bar">
+      <a class="logo" href="index.html">🐾 PetConnect</a>
+      <button class="menu-btn">☰ Menu</button>
+      <nav>
+        <ul id="menu">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="animaux.html">Animaux</a></li>
+          <li><a href="adoption.html">Adoption</a></li>
+          <li><a href="favoris.html" class="active">Favoris <span class="fav-count">0</span></a></li>
+          <li><a href="favoris.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- Liste des favoris -->
+    <section class="container">
+      <h1>Mes favoris</h1>
+      <div id="fav-list" class="grid"></div>
+      <p id="empty" class="empty" hidden>
+        Aucun favori pour le moment.
+        <a href="animaux.html">Parcourir les animaux</a>
+      </p>
+    </section>
+
+    <!-- Infos pratiques, FAQ et contact -->
+    <section class="container two-col top">
+
+      <div>
+        <h2>Informations pratiques</h2>
+        <p>Visites au refuge sur rendez-vous, du mardi au samedi, de 10 h à 17 h.</p>
+
+        <h2>FAQ sur l'adoption</h2>
+
+        <div class="faq">
+          <h3><button>Quel âge faut-il avoir pour adopter ?</button></h3>
+          <div id="r0" hidden>
+            <p>Dans ce scénario fictif, l'adoptant doit être majeur.</p>
+          </div>
+        </div>
+
+        <div class="faq">
+          <h3><button>L'adoption est-elle payante ?</button></h3>
+          <div id="r1" hidden>
+            <p>Aucun paiement n'est demandé sur ce site de démonstration.</p>
+          </div>
+        </div>
+
+        <div class="faq">
+          <h3><button>Puis-je adopter en appartement ?</button></h3>
+          <div id="r2" hidden>
+            <p>Oui, si l'animal choisi est adapté à l'espace et à votre disponibilité.</p>
+          </div>
+        </div>
+
+        <div class="faq">
+          <h3><button>Ma demande est-elle vraiment envoyée ?</button></h3>
+          <div id="r3" hidden>
+            <p>Non. Elle est seulement enregistrée dans votre navigateur.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="contact">
+        <h2>Contact</h2>
+
+        <address>
+          12 rue des Oliviers, Sousse (adresse fictive)<br>
+          contact@petconnect.example<br>
+          +216 00 000 000
+        </address>
+
+        <form id="contact-form" novalidate>
+
+          <div class="field">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom">
+            <span class="error" id="nom-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+            <span class="error" id="email-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="sujet">Sujet</label>
+            <input type="text" id="sujet" name="sujet">
+            <span class="error" id="sujet-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <small id="message-hint">Au moins 10 caractères</small>
+            <textarea id="message" name="message" rows="5"></textarea>
+            <span class="error" id="message-error"></span>
+          </div>
+
+          <button class="btn">Valider le message</button>
+          <p id="contact-ok" class="panel success" hidden></p>
+
+        </form>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>PetConnect</strong> : projet universitaire. Animaux, chiffres et coordonnées fictifs.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/favoris.js"></script>
+</body>
+</html>

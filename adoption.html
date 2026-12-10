@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demande d'adoption | PetConnect</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container bar">
+      <a class="logo" href="index.html">🐾 PetConnect</a>
+      <button class="menu-btn">☰ Menu</button>
+      <nav>
+        <ul id="menu">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="animaux.html">Animaux</a></li>
+          <li><a href="adoption.html" class="active">Adoption</a></li>
+          <li><a href="favoris.html">Favoris <span class="fav-count">0</span></a></li>
+          <li><a href="favoris.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="container narrow">
+
+      <h1>Demande d'adoption</h1>
+      <p class="notice">
+        Simulation : la demande reste dans ce navigateur, rien n'est transmis.
+        Utilisez des données fictives.
+      </p>
+
+      <form id="adopt-form" novalidate>
+
+        <!-- Étape 1 : identité -->
+        <fieldset>
+          <legend>1. Votre identité</legend>
+
+          <div class="field">
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" name="prenom" autocomplete="given-name">
+            <span class="error" id="prenom-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" autocomplete="family-name">
+            <span class="error" id="nom-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+            <span class="error" id="email-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="telephone">Téléphone</label>
+            <small id="telephone-hint">8 chiffres, avec ou sans +216</small>
+            <input type="tel" id="telephone" name="telephone">
+            <span class="error" id="telephone-error"></span>
+          </div>
+        </fieldset>
+
+        <!-- Étape 2 : foyer -->
+        <fieldset>
+          <legend>2. Votre foyer</legend>
+
+          <div class="field">
+            <label for="logement">Logement</label>
+            <select id="logement" name="logement">
+              <option value="">Choisir...</option>
+              <option value="Appartement">Appartement</option>
+              <option value="Maison sans jardin">Maison sans jardin</option>
+              <option value="Maison avec jardin">Maison avec jardin</option>
+            </select>
+            <span class="error" id="logement-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="experience">Expérience avec les animaux</label>
+            <select id="experience" name="experience">
+              <option value="">Choisir...</option>
+              <option value="Première adoption">Première adoption</option>
+              <option value="J'ai déjà eu un animal">J'ai déjà eu un animal</option>
+              <option value="J'ai actuellement un animal">J'ai actuellement un animal</option>
+            </select>
+            <span class="error" id="experience-error"></span>
+          </div>
+        </fieldset>
+
+        <!-- Étape 3 : demande -->
+        <fieldset>
+          <legend>3. Votre demande</legend>
+
+          <div class="field">
+            <label for="animal">Animal choisi</label>
+            <select id="animal" name="animal">
+              <option value="">Choisir...</option>
+            </select>
+            <span class="error" id="animal-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="motivation">Motivation</label>
+            <textarea id="motivation" name="motivation" rows="5"></textarea>
+            <span class="error" id="motivation-error"></span>
+          </div>
+
+          <div class="field">
+            <label class="check">
+              <input type="checkbox" id="engagement">
+              J'accepte les engagements de l'adoptant : soins, alimentation,
+              suivi vétérinaire et aucun abandon.
+            </label>
+            <span class="error" id="engagement-error"></span>
+          </div>
+        </fieldset>
+
+        <button class="btn">Voir le récapitulatif</button>
+      </form>
+
+      <!-- Récapitulatif avant enregistrement -->
+      <section id="recap" class="panel" hidden tabindex="-1">
+        <h2>Récapitulatif</h2>
+        <dl id="recap-list"></dl>
+        <button class="btn" id="confirm">Enregistrer la demande</button>
+        <button class="btn secondary" id="edit">Modifier</button>
+      </section>
+
+      <!-- Message de confirmation -->
+      <section id="done" class="panel success" hidden tabindex="-1"></section>
+
+      <h2>Mes demandes enregistrées</h2>
+      <ul id="requests"></ul>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>PetConnect</strong> : projet universitaire. Animaux, chiffres et coordonnées fictifs.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/adoption.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil | PetConnect</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container bar">
+      <a class="logo" href="index.html">🐾 PetConnect</a>
+      <button class="menu-btn">☰ Menu</button>
+      <nav><ul id="menu"><li><a href="index.html" class="active">Accueil</a></li><li><a href="animaux.html">Animaux</a></li><li><a href="adoption.html">Adoption</a></li><li><a href="favoris.html">Favoris <span class="fav-count">0</span></a></li><li><a href="favoris.html#contact">Contact</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <section class="hero">
+      <div class="container two-col">
+        <div>
+          <h1>Une maison pour eux, un ami pour vous.</h1>
+          <p>PetConnect est une association (fictive) qui accompagne l'adoption responsable. Adopter, c'est s'engager pour toute la vie de l'animal.</p>
+          <a class="btn" href="animaux.html">Rencontrer les animaux</a>
+        </div>
+
+        <div class="slider">
+          <figure><img id="slide-img" src="images/milo-2.svg" alt=""><figcaption id="slide-caption"></figcaption></figure>
+          <div class="slider-controls">
+            <button id="prev" title="Photo précédente">‹</button>
+            <button id="pause">Pause</button>
+            <button id="next" title="Photo suivante">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>Nos pensionnaires à la une</h2>
+      <div id="featured" class="grid"></div>
+    </section>
+
+    <section class="container">
+      <h2>Les étapes de l'adoption</h2>
+      <ol class="grid steps">
+        <li><h3>Choisir</h3><p>Parcourez les fiches et trouvez le compagnon adapté à votre mode de vie.</p></li>
+        <li><h3>Demander</h3><p>Remplissez le formulaire d'adoption et acceptez les engagements.</p></li>
+        <li><h3>Rencontrer</h3><p>L'association organise une visite au refuge (simulation).</p></li>
+        <li><h3>Accueillir</h3><p>Préparez votre logement et offrez-lui le temps de s'adapter.</p></li>
+      </ol>
+    </section>
+
+    <section class="container">
+      <h2>En chiffres <small class="tag">Données fictives</small></h2>
+      <div class="grid stats">
+        <p><strong>240</strong> adoptions</p>
+        <p><strong>35</strong> bénévoles</p>
+        <p><strong id="stat-dispo">0</strong> animaux disponibles</p>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>Témoignages <small class="tag">Témoignages fictifs</small></h2>
+      <div class="grid">
+        <blockquote><p>« Notre chien a transformé nos promenades du soir. »</p><footer>Famille B., Sousse (fictif)</footer></blockquote>
+        <blockquote><p>« L'équipe nous a aidés à choisir un chat calme, parfait pour un appartement. »</p><footer>Amira K., Tunis (fictif)</footer></blockquote>
+        <blockquote><p>« Adopter un lapin demande de l'attention, et nous ne regrettons rien. »</p><footer>Yassine M., Monastir (fictif)</footer></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>PetConnect</strong> : projet universitaire. Animaux, chiffres et coordonnées fictifs.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/accueil.js"></script>
+</body>
+</html>
