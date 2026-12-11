@@ -7,34 +7,18 @@
 
 // Enlève les espaces au début et à la fin d'un texte
 function nettoyerEspaces(texte) {
-  let debut = 0;
-  let fin = texte.length;
-  while (debut < fin && texte.charAt(debut) === " ") {
-    debut++;
-  }
-  while (fin > debut && texte.charAt(fin - 1) === " ") {
-    fin--;
-  }
-  return texte.substring(debut, fin);
+  return texte.trim();
 }
 
 // Le tableau contient-il cette valeur ?
 function contient(tableau, valeur) {
-  for (let i = 0; i < tableau.length; i++) {
-    if (tableau[i] === valeur) {
-      return true;
-    }
-  }
-  return false;
+  return tableau.includes(valeur);
 }
 
 
-/* ================= Stockage local (LocalStorage) =================
-   Les données sont conservées en JSON : JSON.stringify() pour écrire,
-   JSON.parse() pour lire. Les favoris sont un tableau d'identifiants,
-   les demandes un tableau d'objets. */
+/* ================= Stockage local (LocalStorage) ================= */
 
-// Lit une liste (tableau) enregistrée ; renvoie [] si rien ou si le contenu est invalide
+// Lit une liste stockée sous forme de texte JSON
 function lireListeStockee(nom) {
   const texte = localStorage.getItem(nom);
   if (texte === null) {
@@ -46,18 +30,16 @@ function lireListeStockee(nom) {
       return liste;
     }
   } catch (erreur) {
-    // contenu illisible : on repart d'une liste vide
+    
   }
   return [];
 }
 
-// Enregistre une liste (tableau) sous forme de texte JSON
+// Enregistre une liste sous forme de texte JSON
 function ecrireListeStockee(nom, liste) {
   localStorage.setItem(nom, JSON.stringify(liste));
 }
 
-
-/* ================= DOM : petits outils ================= */
 
 // Supprime tous les enfants d'un élément
 function vider(noeud) {
@@ -66,7 +48,7 @@ function vider(noeud) {
   }
 }
 
-// Remplace le texte d'un élément (repéré par son id)
+// Remplace le texte d'un élément 
 function ecrire(id, texte) {
   const noeud = document.getElementById(id);
   vider(noeud);
@@ -117,7 +99,7 @@ function texteAge(age) {
   return age + " an";
 }
 
-// Lit l'identifiant dans l'adresse de la page : animal.html?id=milo
+// Lit l'identifiant dans l'url
 function identifiantUrl() {
   const adresse = location.href;
   const position = adresse.indexOf("?id=");
@@ -159,7 +141,7 @@ function basculerFavori(id) {
     toast("Ajouté aux favoris");
   }
   majCompteur();
-  rafraichir(); // chaque page définit sa propre fonction rafraichir()
+  rafraichir(); 
 }
 
 
@@ -246,7 +228,7 @@ function controler(id, valide, message) {
   return valide;
 }
 
-// Un email valide : texte@domaine.extension, sans espace
+// Un email valide 
 function estEmail(texte) {
   const arobase = texte.indexOf("@");
   if (arobase < 1 || texte.indexOf(" ") !== -1) {

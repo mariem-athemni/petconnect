@@ -11,7 +11,7 @@ function groupeAge(age) {
   return "senior";
 }
 
-// Un animal passe-t-il tous les filtres ?
+// filtrage 
 function correspond(a) {
   const recherche = lire("search").toUpperCase();
   const espece = lireChoix("species");

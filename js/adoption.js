@@ -1,6 +1,4 @@
-/* Demande d'adoption : validation, récapitulatif, enregistrement local.
-   Les demandes sont enregistrées en JSON (tableau d'objets) dans "pc_demandes" :
-   { reference, date, animal, prenom, nom, email, telephone, logement, experience, motivation } */
+/* Demande d'adoption : validation, récapitulatif, enregistrement local. */
 
 const formulaire = document.getElementById("adopt-form");
 const recap = document.getElementById("recap");
@@ -20,7 +18,7 @@ function remplirAnimaux() {
   }
 }
 
-// Si on vient d'une fiche, l'animal est déjà choisi
+// l'animal est déjà choisi
 function choisirAnimalDeLUrl() {
   const id = identifiantUrl();
   const liste = document.getElementById("animal");
@@ -34,7 +32,7 @@ function choisirAnimalDeLUrl() {
   }
 }
 
-// Existe-t-il déjà une demande pour cet animal avec cet email ?
+// demande existante pour cet animal et cet email 
 function dejaDemande(idAnimal, email) {
   const demandes = lireListeStockee("pc_demandes");
   for (let i = 0; i < demandes.length; i++) {
@@ -128,7 +126,7 @@ function viderFormulaire() {
 // Étape 2 : enregistrer la demande dans le LocalStorage
 function enregistrer() {
   const reference = "PC-" + Math.floor(Math.random() * 90000 + 10000);
-  const date = ("" + new Date()).substring(0, 15); // ex. : Thu Dec 10 2026
+  const date = ("" + new Date()).substring(0, 15); 
 
   const demande = {
     reference: reference,

@@ -31,7 +31,7 @@ function basculerFaq(bloc) {
   }
 }
 
-// Formulaire de contact : validation et confirmation (rien n'est envoyé)
+// Formulaire de contact : validation et confirmation 
 function envoyerContact() {
   const confirmation = document.getElementById("contact-ok");
   confirmation.hidden = true;
@@ -47,7 +47,7 @@ function envoyerContact() {
     document.getElementById("email").value = "";
     document.getElementById("sujet").value = "";
     document.getElementById("message").value = "";
-    ecrire("contact-ok", "Message validé localement. Simulation : aucun email n'a été envoyé.");
+    ecrire("contact-ok", "Message validé localement.");
     confirmation.hidden = false;
   }
 }
@@ -66,7 +66,7 @@ for (let i = 0; i < blocs.length; i++) {
 
 document.getElementById("contact-form").onsubmit = function () {
   envoyerContact();
-  return false; // on ne quitte pas la page
+  return false; 
 };
 
 afficherFavoris();

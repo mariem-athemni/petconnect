@@ -36,7 +36,6 @@
 
       <form id="adopt-form" novalidate>
 
-        <!-- Étape 1 : identité -->
         <fieldset>
           <legend>1. Votre identité</legend>
 
@@ -66,7 +65,6 @@
           </div>
         </fieldset>
 
-        <!-- Étape 2 : foyer -->
         <fieldset>
           <legend>2. Votre foyer</legend>
 
@@ -93,7 +91,6 @@
           </div>
         </fieldset>
 
-        <!-- Étape 3 : demande -->
         <fieldset>
           <legend>3. Votre demande</legend>
 
@@ -124,7 +121,6 @@
         <button class="btn">Voir le récapitulatif</button>
       </form>
 
-      <!-- Récapitulatif avant enregistrement -->
       <section id="recap" class="panel" hidden tabindex="-1">
         <h2>Récapitulatif</h2>
         <dl id="recap-list"></dl>
@@ -132,7 +128,6 @@
         <button class="btn secondary" id="edit">Modifier</button>
       </section>
 
-      <!-- Message de confirmation -->
       <section id="done" class="panel success" hidden tabindex="-1"></section>
 
       <h2>Mes demandes enregistrées</h2>
@@ -142,9 +137,19 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p><strong>PetConnect</strong> : projet universitaire. Animaux, chiffres et coordonnées fictifs.</p>
+  <div class="container">
+    <div class="footer-info">
+      <div>
+        <h3>Où nous trouver</h3>
+        <p>12 Rue des Jasmins<br>4000 Sousse, Tunisie</p>
+        <p>Lun - Sam : 9h - 17h</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Tél. : +216 23 120 265<br>Email : contact@petconnect.tn</p>
+      </div>
     </div>
+  </div>
   </footer>
 
   <div id="toast" class="toast"></div>

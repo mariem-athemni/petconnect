@@ -1,4 +1,4 @@
-/* Fiche d'un animal : l'identifiant est dans l'adresse (animal.html?id=milo) */
+/* Fiche d'un animal */
 
 let animalCourant = null;
 let vignettes = []; // les boutons des miniatures
@@ -18,7 +18,7 @@ function afficherFiche() {
 
   const colonnes = creer("div", "", "two-col top");
 
-  // ----- Colonne de gauche : galerie de photos -----
+  // galerie de photos
   const gauche = document.createElement("div");
 
   const grande = document.createElement("img");
@@ -49,7 +49,7 @@ function afficherFiche() {
   gauche.appendChild(zoneVignettes);
   colonnes.appendChild(gauche);
 
-  // ----- Colonne de droite : informations -----
+  // informations 
   const droite = document.createElement("div");
 
   const titre = creer("h1", a.nom + " ", "");
@@ -74,7 +74,7 @@ function afficherFiche() {
   }
   droite.appendChild(liste);
 
-  // Boutons : adoption (désactivé si adopté) et favoris
+  // Boutons : adoption et favoris
   const actions = creer("div", "", "actions");
 
   const adopter = creer("button", "Demander l'adoption", "btn");

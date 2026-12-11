@@ -19,26 +19,87 @@
 
     <section class="container">
       <h1>Nos animaux</h1>
+
       <form id="filters" class="filters">
-        <label>Recherche par nom<input type="search" id="search" placeholder="Ex. : Milo"></label>
-        <label>Espèce<select id="species"><option value="">Toutes</option><option value="Chien">Chien</option><option value="Chat">Chat</option><option value="Lapin">Lapin</option></select></label>
-        <label>Âge<select id="age"><option value="">Tous</option><option value="jeune">Moins de 2 ans</option><option value="adulte">2 à 6 ans</option><option value="senior">7 ans et plus</option></select></label>
-        <label>Taille<select id="size"><option value="">Toutes</option><option value="Petit">Petit</option><option value="Moyen">Moyen</option><option value="Grand">Grand</option></select></label>
-        <label>Disponibilité<select id="status"><option value="">Tous</option><option value="disponible">Disponible</option><option value="adopté">Adopté</option></select></label>
-        <label>Tri<select id="sort"><option value="">Par défaut</option><option value="asc">Âge croissant</option><option value="desc">Âge décroissant</option></select></label>
-        <label class="check"><input type="checkbox" id="only-fav"> Favoris seulement</label>
+
+        <label>Recherche par nom
+          <input type="search" id="search" placeholder="Ex. : Milo">
+        </label>
+
+        <label>Espèce
+          <select id="species">
+            <option value="">Toutes</option>
+            <option value="Chien">Chien</option>
+            <option value="Chat">Chat</option>
+            <option value="Lapin">Lapin</option>
+          </select>
+        </label>
+
+        <label>Âge
+          <select id="age">
+            <option value="">Tous</option>
+            <option value="jeune">Moins de 2 ans</option>
+            <option value="adulte">2 à 6 ans</option>
+            <option value="senior">7 ans et plus</option>
+          </select>
+        </label>
+
+        <label>Taille
+          <select id="size">
+            <option value="">Toutes</option>
+            <option value="Petit">Petit</option>
+            <option value="Moyen">Moyen</option>
+            <option value="Grand">Grand</option>
+          </select>
+        </label>
+
+        <label>Disponibilité
+          <select id="status">
+            <option value="">Tous</option>
+            <option value="disponible">Disponible</option>
+            <option value="adopté">Adopté</option>
+          </select>
+        </label>
+
+        <label>Tri
+          <select id="sort">
+            <option value="">Par défaut</option>
+            <option value="asc">Âge croissant</option>
+            <option value="desc">Âge décroissant</option>
+          </select>
+        </label>
+
+        <label class="check">
+          <input type="checkbox" id="only-fav"> Favoris seulement
+        </label>
+
         <button type="reset" class="btn secondary">Réinitialiser</button>
+
       </form>
+
       <p id="count"></p>
+
       <div id="list" class="grid"></div>
       <p id="empty" class="empty" hidden>Aucun animal trouvé. Modifiez ou réinitialisez les filtres.</p>
     </section>
   </main>
+
   <footer class="site-footer">
-    <div class="container">
-      <p><strong>PetConnect</strong> : projet universitaire. Animaux, chiffres et coordonnées fictifs.</p>
+  <div class="container">
+    <div class="footer-info">
+      <div>
+        <h3>Où nous trouver</h3>
+        <p>12 Rue des Jasmins<br>4000 Sousse, Tunisie</p>
+        <p>Lun - Sam : 9h - 17h</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Tél. : +216 23 120 265<br>Email : contact@petconnect.tn</p>
+      </div>
     </div>
+  </div>
   </footer>
+  
   <div id="toast" class="toast"></div>
   <script src="js/data.js"></script>
   <script src="js/common.js"></script>
