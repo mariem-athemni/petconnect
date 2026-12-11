@@ -1,6 +1,4 @@
-/* PetConnect : fonctions partagées par toutes les pages.
-   JavaScript simple, dans l'esprit du cours : variables, tableaux, boucles,
-   fonctions, événements, DOM. */
+/* PetConnect : fonctions partagées par toutes les pages.*/
 
 
 /* ================= Texte ================= */
@@ -82,7 +80,7 @@ function toast(message) {
 
 /* ================= Animaux et favoris ================= */
 
-// Cherche un animal avec son identifiant (null si introuvable)
+// Cherche un animal avec son identifiant 
 function trouverAnimal(id) {
   for (let i = 0; i < ANIMAUX.length; i++) {
     if (ANIMAUX[i].id === id) {
@@ -239,7 +237,7 @@ function estEmail(texte) {
   return point > 0 && point < reste.length - 1 && reste.indexOf("@") === -1;
 }
 
-// Un numéro valide : 8 chiffres, avec ou sans +216 (espaces, points, tirets permis)
+// validation numero 
 function estTelephone(texte) {
   let chiffres = "";
   for (let i = 0; i < texte.length; i++) {

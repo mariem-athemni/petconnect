@@ -3,7 +3,7 @@
 const formulaire = document.getElementById("adopt-form");
 const recap = document.getElementById("recap");
 const termine = document.getElementById("done");
-let brouillon = null; // la demande en cours (avant confirmation)
+let brouillon = null; 
 
 // Remplit la liste des animaux disponibles
 function remplirAnimaux() {
